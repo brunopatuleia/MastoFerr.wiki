@@ -1,0 +1,39 @@
+# Profile Updater
+
+Automatically updates your Mastodon profile metadata fields with what you're currently watching, reading, or listening to. Runs as a background thread and only writes to your profile when the content actually changes.
+
+> Mastodon profiles support a maximum of **4 metadata fields**. The updater can occupy up to 4 slots (music, movies, books, custom). Enable only what you need if you use fields for other things like your website.
+
+Configure in **Settings → Profile Fields**.
+
+## Music — Last.fm / ListenBrainz / Navidrome
+
+Shows your currently playing or most recently played track. You can configure up to three music sources — if one fails, the next is used as fallback. Updates every ~60 seconds.
+
+**Example:** `🎵 Radiohead - Karma Police`
+
+| Setting | Description |
+|---------|-------------|
+| Last.fm username | Your Last.fm username |
+| ListenBrainz token | Your ListenBrainz user token |
+| Navidrome URL / user / password | Your Navidrome server credentials |
+
+## Movies — Letterboxd
+
+Shows the last movie you watched from your public Letterboxd RSS feed. Includes year and star rating. Updates every 6 hours.
+
+**Example:** `🎬 Oppenheimer (2023) ★★★★½`
+
+## Books — Goodreads
+
+Shows the last book you finished and rated, from your Goodreads RSS feed. Updates every 6 hours.
+
+**Example:** `📚 Dune by Frank Herbert ★★★★★`
+
+## Custom Field
+
+A static text field you control entirely. Useful for a status message, a link, or anything else.
+
+## Field Order
+
+Drag and drop the sections in Settings to control the order they appear on your Mastodon profile.

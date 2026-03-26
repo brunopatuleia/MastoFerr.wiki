@@ -36,7 +36,7 @@ Enable in **Settings → Auto Toots → Album Listening Posts**.
 
 Posts a toot with the album cover whenever you star/love a track in Navidrome. New stars are detected within ~60 seconds.
 
-**Post format:**
+**Default post format:**
 ```
 Artist - Track Title
 
@@ -46,3 +46,19 @@ Artist - Track Title
 ```
 
 Enable in **Settings → Auto Toots → Navidrome — Loved Track**.
+
+### Template Variables
+
+You can write a custom template using these variables (click the chips in Settings to insert them):
+
+| Variable | Description |
+|----------|-------------|
+| `%Artist%` | Track artist |
+| `%Title%` | Track title |
+| `%Album%` | Album name |
+| `%Year%` | Release year |
+| `%GenreTag%` | First genre as a hashtag |
+| `%GenreTags%` | All genre hashtags (up to 5) |
+| `%GenreTags:N%` | First N genre hashtags |
+| `%SimilarArtists%` | Top 3 similar artists from Last.fm (requires Last.fm API key) |
+| `%SongLink%` | Odesli/Songlink URL for the track |

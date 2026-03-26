@@ -6,17 +6,21 @@ Automatically updates your Mastodon profile metadata fields with what you're cur
 
 Configure in **Settings → Profile Fields**.
 
-## Music — Last.fm / ListenBrainz / Navidrome
+## Music — Last.fm / ListenBrainz / Navidrome / libre.fm
 
-Shows your currently playing or most recently played track. You can configure up to three music sources — if one fails, the next is used as fallback. Updates every ~60 seconds.
+Shows your currently playing or most recently played track. You can configure multiple music sources — if one fails, the next is used as fallback. Updates every ~60 seconds.
 
 **Example:** `🎵 Radiohead - Karma Police`
 
 | Setting | Description |
 |---------|-------------|
 | Last.fm username | Your Last.fm username |
+| Last.fm API key | Required for `%SimilarArtists%` in auto-toots |
 | ListenBrainz token | Your ListenBrainz user token |
 | Navidrome URL / user / password | Your Navidrome server credentials |
+| libre.fm username | Your libre.fm username (no API key required) |
+
+libre.fm uses the same API format as Last.fm and works as a standalone source or fallback.
 
 ## Movies — Letterboxd
 

@@ -17,6 +17,10 @@ Mastoferr can automatically post to your Mastodon account based on your activity
 
 Any source can optionally require your approval via Discord before the toot is posted. See [Discord Confirmation](Discord-Confirmation).
 
+## Templates
+
+Sources that support a custom template show clickable variable chips in the settings editor. Click a chip to insert the corresponding `%Variable%` placeholder at the cursor position. Available variables differ per source — see each source's page for the full list.
+
 ## Hashtags
 
 Each source has a hashtag field. Leave it blank to use the default. Genre tags are appended automatically (up to 5) when genre data is available. All special characters (hyphens, ampersands, etc.) are stripped from genre names — e.g. `Avant-garde Metal` → `#AvantGardeMetal`.

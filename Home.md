@@ -18,3 +18,4 @@ Welcome to the Mastoferr documentation.
 - [Backup & Export](Backup-and-Export)
 - [Security](Security)
 - [Updating & Deploying](Updating-and-Deploying)
+- [Logs](Logs)

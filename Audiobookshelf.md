@@ -38,3 +38,7 @@ If your Audiobookshelf is publicly accessible, Mastoferr can append a share link
 | Share link expiry | How long the link stays active, in hours |
 
 Leave **ABS Public URL** blank to disable. This is purely opt-in — if you only use ABS on LAN or VPN there is nothing to configure here.
+
+## Profile Field Update
+
+Starting or finishing a book on Audiobookshelf also updates your **LAST BOOK** Mastodon profile field in the same loop iteration, showing `📚 Title by Author`. If you also have Goodreads configured, whichever source updated the field most recently takes precedence.

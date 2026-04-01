@@ -24,3 +24,16 @@ Sources that support a custom template show clickable variable chips in the sett
 ## Hashtags
 
 Each source has a hashtag field. Leave it blank to use the default. Genre tags are appended automatically (up to 5) when genre data is available. All special characters (hyphens, ampersands, etc.) are stripped from genre names — e.g. `Avant-garde Metal` → `#AvantGardeMetal`.
+
+## Dedup Failsafe
+
+Every auto-toot is checked against a `posted_toots` database table before being sent. Posting is blocked if either condition is met:
+
+| Rule | Threshold |
+|------|-----------|
+| Same **post type** (e.g. album, starred track) posted too recently | 30 minutes |
+| **Identical content** (SHA-256 hash) already posted | 24 hours |
+
+When a toot is blocked you will see a `WARNING: Toot blocked by dedup failsafe` entry in the [Logs](Logs) page. The table is pruned automatically — rows older than 24 hours are removed on each write.
+
+This failsafe applies to all sources: album, starred track, book started/finished (Goodreads), weekly artists, ABS started/finished, and the Discord confirm-toot endpoint.

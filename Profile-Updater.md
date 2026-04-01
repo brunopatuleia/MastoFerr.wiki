@@ -28,9 +28,14 @@ Shows the last movie you watched from your public Letterboxd RSS feed. Includes 
 
 **Example:** `🎬 Oppenheimer (2023) ★★★★½`
 
-## Books — Goodreads
+## Books — Goodreads / Audiobookshelf
 
-Shows the last book you finished and rated, from your Goodreads RSS feed. Updates every 6 hours.
+Shows the last book you finished and rated. Updated by:
+
+- **Goodreads** — rated/finished book from your RSS feed (checked every 6 hours)
+- **Audiobookshelf** — when you start or finish an audiobook (checked every 15 minutes); no rating shown since ABS does not provide one
+
+If both are configured, whichever updated most recently wins.
 
 **Example:** `📚 Dune by Frank Herbert ★★★★★`
 

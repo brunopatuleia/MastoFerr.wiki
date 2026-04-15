@@ -15,7 +15,7 @@ Mastoferr can automatically post to your Mastodon account based on your activity
 
 ## Discord Confirmation
 
-Any source can optionally require your approval via Discord before the toot is posted. See [Discord Confirmation](Discord-Confirmation).
+Any source can optionally require your approval via Discord before the toot is posted. When a trigger fires, Discord sends a preview of the toot; clicking the link opens the **Post Queue** (`/queue`) where you can **Post** or **Dismiss** each pending item. See [Discord Confirmation](Discord-Confirmation).
 
 ## Templates
 
